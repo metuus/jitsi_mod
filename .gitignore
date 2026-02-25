@@ -1,0 +1,8 @@
+```
+# Compressed files
+*.zip
+
+# Directories
+docker-jitsi-meet/
+skynet/
+```
